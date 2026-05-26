@@ -1,0 +1,13 @@
+name: Mobile scan
+
+on:
+  push:
+    branches : [ main ]
+  pull_request:
+    branches : [ main ]
+
+jobs:
+  security-scan:
+    name: Call the Reusable workflow
+    uses: leeduybinh/devops-lab-workspace/.github/workflows/devops-mobile-scan-cronjob.yml@main
+    
